@@ -1,4 +1,14 @@
-# /* Command to generate models SDK */
+## /* Run server */
+* cd /project-path
+* node .
+
+## /* Run client */
+* cd /project-path/client
+* ng serve
+
+## /* Create new model */
+* slc loopback:model
+## /* Generate models SDK */
 * npm install --save @mean-expert/{loopback-component-realtime,loopback-sdk-builder}
 * cd to/loopback/project
 * cd client
@@ -6,5 +16,3 @@
 * cd ..
 * ./node_modules/.bin/lb-sdk server/server.js client/sdk
 
-# /* Command to create new model */
-* slc loopback:model
