@@ -17,7 +17,7 @@
 * ./node_modules/.bin/lb-sdk server/server.js client/sdk
 
 ## Build SDK
-* ./node_modules/.bin/lb-sdk server/server.js /path/to/client/sdk
+* ./node_modules/.bin/lb-sdk server/server.js /client/sdk
 
 ## /* Angular CLI*/
 * [Angular CLI](https://github.com/angular/angular-cli)
