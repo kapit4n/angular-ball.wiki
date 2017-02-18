@@ -13,6 +13,9 @@
 * cd to/loopback/project
 * cd client
 
+## /* Generate relations SDK */
+*lb relation
+
 ## Build SDK
 * rm -rf client/sdk
 * cd angular-ball
