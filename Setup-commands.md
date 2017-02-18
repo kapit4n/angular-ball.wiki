@@ -14,7 +14,7 @@
 * cd client
 
 ## /* Generate relations SDK */
-*lb relation
+* apic loopback:relation
 
 ## Build SDK
 * rm -rf client/sdk
