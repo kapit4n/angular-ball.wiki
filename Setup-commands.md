@@ -17,8 +17,8 @@
 * apic loopback:relation
 
 ## Build SDK
-* rm -rf client/sdk
 * cd angular-ball
+* rm -rf client/sdk
 * ./node_modules/.bin/lb-sdk server/server.js client/sdk
 
 ## /* Angular CLI*/
