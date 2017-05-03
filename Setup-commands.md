@@ -24,4 +24,4 @@
 ## /* Angular CLI*/
 * [Angular CLI](https://github.com/angular/angular-cli)
 * ng generate component my-new-component
-
+* ng g module my-module
