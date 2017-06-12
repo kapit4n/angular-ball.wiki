@@ -7,7 +7,9 @@
 * ng serve
 
 ## /* Create new model */
+* lb model
 * slc loopback:model
+
 ## /* Generate models SDK */
 * npm install --save @mean-expert/{loopback-component-realtime,loopback-sdk-builder}
 * cd to/loopback/project
@@ -15,6 +17,7 @@
 
 ## /* Generate relations SDK */
 * apic loopback:relation
+* lb relation
 
 ## Build SDK
 * cd angular-ball
