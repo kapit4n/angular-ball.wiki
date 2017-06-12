@@ -1,3 +1,6 @@
+## /* Instal loopback*/
+* npm install -g loopback-cli
+
 ## /* Run server */
 * cd /project-path
 * node .
